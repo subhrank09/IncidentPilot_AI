@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IncidentPilot AI</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="shell">
+<header><div><div class="eyebrow">INCIDENT OPERATIONS / AI AGENT</div><h1>IncidentPilot <span>AI</span></h1><p>Investigate with evidence. Recover with human control.</p></div><div class="live"><i></i> SYNTHETIC DEMO</div></header>
+<section class="hero"><div><div class="eyebrow">CONTROL ROOM</div><h2>Turn noisy alerts into<br><span>actionable recovery plans.</span></h2><p>Run a simulated SEV-2 incident to see the agent investigate logs, metrics and deployments, then pause for human approval.</p><button id="run">▶ Run demo incident</button></div><div class="hero-stat"><small>DEMO SERVICE</small><strong>payments-api</strong><div class="pill red">SEV-2 · elevated errors</div><small class="muted">No production infrastructure is connected.</small></div></section>
+<section class="stats"><div><small>TOTAL INCIDENTS</small><b id="total">0</b></div><div><small>AWAITING APPROVAL</small><b id="pending">0</b></div><div><small>SIMULATED RESOLUTIONS</small><b id="resolved">0</b></div><div><small>HUMAN REJECTIONS</small><b id="rejected">0</b></div></section>
+<section class="layout"><div class="panel"><div class="panel-head"><h3>Investigation timeline</h3><span id="status" class="pill">No active run</span></div><div id="timeline" class="timeline empty">Run the demo to start an investigation.</div></div>
+<div class="panel"><div class="panel-head"><h3>Incident intelligence</h3><span class="muted">Evidence-led</span></div><div id="diagnosis" class="empty">Diagnosis will appear here.</div><div id="evidence"></div><div id="approval" class="approval hidden"><div class="eyebrow">HUMAN CHECKPOINT</div><h3>Approve simulated rollback?</h3><p id="plan"></p><div class="actions"><button id="approve">Approve & simulate</button><button id="deny" class="secondary">Deny action</button></div><small class="muted">The action only changes demo state; no real service is touched.</small></div></div></section>
+<section class="memory-panel panel">
+  <div class="panel-head"><h3>Adaptive incident memory</h3><span id="memory-count" class="muted">Persistent reviewed cases</span></div>
+  <div id="memory-overview" class="memory-overview"><div class="memory-empty">Reviewed incidents will become reusable memory after a human decision.</div></div>
+  <div id="memory-history" class="memory-history"></div>
+</section>
+<section class="panel correlation-panel">
+    <div class="panel-head">
+        <div>
+            <h3>Cross-Incident Correlation</h3>
+            <p class="muted">
+                Discover recurring failures across historical incidents.
+            </p>
+        </div>
+        <span class="pill">PATTERN INTELLIGENCE</span>
+    </div>
+
+    <div class="correlation-stats">
+        <div>
+            <small>INCIDENTS ANALYZED</small>
+            <b id="corr-total">0</b>
+        </div>
+        <div>
+            <small>CORRELATED PAIRS</small>
+            <b id="corr-pairs">0</b>
+        </div>
+        <div>
+            <small>RECURRING PATTERNS</small>
+            <b id="corr-patterns">0</b>
+        </div>
+    </div>
+
+    <div class="correlation-section">
+        <h4>Recurring incident patterns</h4>
+        <div id="correlation-patterns">
+            <p class="empty">Loading historical patterns...</p>
+        </div>
+    </div>
+
+    <div class="correlation-section">
+        <h4>Strongest correlated incidents</h4>
+        <div id="correlation-pairs">
+            <p class="empty">Loading correlated incidents...</p>
+        </div>
+    </div>
+
+    <small class="muted">
+        Similarity scores are heuristic signals, not probabilities
+        or proof of causation.
+    </small>
+</section>
+<footer>IncidentPilot AI · Code Relay 5.0 · Synthetic data only</footer></div><script src="/static/app.js"></script></body></html>
