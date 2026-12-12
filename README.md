@@ -2,19 +2,12 @@
 
 ### Agentic AI-Powered Incident Investigation, Root Cause Analysis & Recovery Intelligence
 
-**Code Relay 5.0 \| Agentic AI × TrueFoundry Track**
+**Code Relay 5.0 | Agentic AI × TrueFoundry Track**
 
-```{=html}
-<p align="center">
-```
-`<a href="https://incidentpilot-ai-l1f7.onrender.com/">`{=html}`<strong>`{=html}🚀
-Live Demo`</strong>`{=html}`</a>`{=html}  • 
-`<a href="https://github.com/subhrank09/IncidentPilot_AI">`{=html}`<strong>`{=html}💻
-GitHub Repository`</strong>`{=html}`</a>`{=html}
-```{=html}
-</p>
-```
-**Live Application:** https://incidentpilot-ai-l1f7.onrender.com/\
+[🚀 **Live Demo**](https://incidentpilot-ai-l1f7.onrender.com/) · [💻 **GitHub Repository**](https://github.com/subhrank09/IncidentPilot_AI)
+
+**Live Application:** https://incidentpilot-ai-l1f7.onrender.com/
+
 **Source Code:** https://github.com/subhrank09/IncidentPilot_AI
 
 IncidentPilot AI is an AI-powered incident operations platform designed
